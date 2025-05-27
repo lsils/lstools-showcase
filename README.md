@@ -103,6 +103,8 @@ Toolkit* (MNT)](https://www.cda.cit.tum.de/research/nanotech/mnt/), *Technical U
 
 [ALSO](https://github.com/nbulsi/also/) (Zhufei Chu, *Ningbo University, China*)
 
+[aigverse](https://github.com/marcelwa/aigverse) (Marcel Walter, *Technical University of Munich, Germany*)
+
 If you are using the EPFL logic synthesis libraries in a project, we'd be happy to hear about it and list your project in this list.
 
 ## Events
